@@ -2450,3 +2450,90 @@ body:has(.modal:target) {
     transition: none;
   }
 }
+
+/* ===== CURIOSIDADES: QUEIMADAS =====
+   Seção escura, com tons de brasa, para chamar atenção. */
+.queimadas {
+  background: linear-gradient(180deg, #2a160d 0%, #1a2a1f 100%);
+  color: #f5f0df;
+}
+
+.queimadas h2 {
+  color: white;
+}
+
+.queimadas .sobretitulo {
+  color: #f59e4c;
+}
+
+.queimadas .bloco-cultura img {
+  height: 360px;
+}
+
+.queimadas .bloco-cultura figcaption {
+  color: rgba(245, 240, 223, .7);
+}
+
+.queimadas-numeros {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 40px 0 10px;
+}
+
+.queimada-numero {
+  border: 1px solid rgba(245, 158, 76, .45);
+  border-radius: 12px;
+  padding: 18px 20px;
+  background: rgba(0, 0, 0, .2);
+}
+
+.queimada-numero strong {
+  display: block;
+  font: bold 30px Georgia, serif;
+  color: #f59e4c;
+  margin-bottom: 4px;
+}
+
+.queimada-numero span {
+  font-size: 14px;
+}
+
+.queimadas-titulo {
+  font: bold 24px Georgia, serif;
+  color: white;
+  margin: 40px 0 16px;
+}
+
+.queimadas .dica {
+  border-left-color: #f59e4c;
+}
+
+.queimadas .dica h3 {
+  color: white;
+}
+
+.queimadas .dica p {
+  color: rgba(245, 240, 223, .88);
+}
+
+.queimadas .dica a {
+  color: #f59e4c;
+}
+
+.queimadas .fato {
+  border-top-color: #f59e4c;
+  color: var(--texto);
+}
+
+.queimadas-fonte {
+  margin: 30px 0 0;
+  font-size: 12px;
+  color: rgba(245, 240, 223, .65);
+}
+
+@media (max-width: 850px) {
+  .queimadas-numeros {
+    grid-template-columns: 1fr;
+  }
+}
