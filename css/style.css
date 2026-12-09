@@ -542,10 +542,10 @@ body {
   margin: 0 0 12px;
 }
 
-/* 2 fotos lado a lado no computador */
+/* 3 fotos lado a lado no computador (2 no tablet e 1 no celular) */
 .galeria-grade {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
@@ -602,7 +602,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 35px;
-  z-index: 5;
+  z-index: 100; /* acima do menu (z-index 50) */
 }
 
 .lightbox:target {
@@ -2293,6 +2293,34 @@ body:has(.modal:target) {
 @media (max-width: 560px) {
   .patrimonio-grade,
   .lendas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== GALERIA: contador e crédito das fotos ===== */
+.galeria-total {
+  font: bold 12px Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5b6b62;
+  margin-left: 8px;
+}
+
+.galeria-credito {
+  display: block;
+  font-size: 11px;
+  font-weight: normal;
+  color: #5b6b62;
+}
+
+@media (max-width: 850px) {
+  .galeria-grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .galeria-grade {
     grid-template-columns: 1fr;
   }
 }

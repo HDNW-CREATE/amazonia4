@@ -23,7 +23,8 @@ Páginas
                     vida ribeirinha (fotos de demonstração do Pexels).
 - localizacao.html  Onde fica a Amazônia, mapa interativo da região e fontes
                     oficiais para consulta.
-- galeria.html      Galeria de imagens; clique em uma foto para ampliá-la.
+- galeria.html      Galeria com 42 imagens em 5 categorias; clique em uma
+                    foto para ampliá-la.
 
 Estrutura de pastas
 -------------------
