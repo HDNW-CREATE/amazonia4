@@ -403,6 +403,15 @@ body {
   gap: 18px;
 }
 
+/* Se sobrar um card sozinho na última linha, ele fica centralizado */
+@media (min-width: 851px) {
+  .curiosidades-lista > .flip-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 9px);
+  }
+}
+
 /*
   FLIP CARD (CARD QUE VIRA) SEM JAVASCRIPT
   - .flip-card: a "moldura" do card. O perspective dá profundidade,
