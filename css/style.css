@@ -470,6 +470,11 @@ body {
   display: block;
 }
 
+/* Para fotos em que o principal está no alto (ex.: cabeça do tucano) */
+.flip-card-frente img.foto-topo {
+  object-position: center 15%;
+}
+
 /* Título sobre uma faixa escura em degradê, na parte de baixo da foto */
 .secao .flip-card-frente h2 {
   position: absolute;
