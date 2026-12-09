@@ -18,8 +18,9 @@ Páginas
                     Alter do Chão, Anavilhanas) e dicas de turismo responsável.
 - curiosidades.html Curiosidades sobre a floresta, os rios, a fauna, a flora
                     e os povos da Amazônia.
-- localizacao.html  Onde fica a Amazônia, mapa interativo da região e fontes
-                    oficiais para consulta.
+- localizacao.html  Onde fica a Amazônia, mapa interativo da região, seção
+                    "A Amazônia em números" com dados oficiais do IBGE
+                    (Amazônia Legal, bioma e Censo 2022) e fontes oficiais.
 - galeria.html      Galeria de imagens; clique em uma foto para ampliá-la.
 
 Estrutura de pastas
