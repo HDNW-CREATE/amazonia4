@@ -18,6 +18,9 @@ Páginas
                     Alter do Chão, Anavilhanas) e dicas de turismo responsável.
 - curiosidades.html Curiosidades sobre a floresta, os rios, a fauna, a flora
                     e os povos da Amazônia.
+- historia.html     História e Cultura: linha do tempo, povos indígenas,
+                    ciclo da borracha, patrimônio, boi-bumbá, lendas e
+                    vida ribeirinha (fotos de demonstração do Pexels).
 - localizacao.html  Onde fica a Amazônia, mapa interativo da região e fontes
                     oficiais para consulta.
 - galeria.html      Galeria de imagens; clique em uma foto para ampliá-la.
@@ -29,6 +32,7 @@ amazonia_turismo_site/
 ├── index.html
 ├── turismo.html
 ├── curiosidades.html
+├── historia.html
 ├── localizacao.html
 ├── galeria.html
 │
